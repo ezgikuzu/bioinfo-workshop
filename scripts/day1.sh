@@ -30,7 +30,7 @@ conda env list
 # bu dosyadan oluşturulur. Komutlar scripts/day1.sh dosyasına eklenir.
 cat envs/rnaseq.yml
 
-#evs kurulur.
+# rnaseq.yml dosyasına göre Conda ortamı oluşturulur.
 conda env create -f envs/rnaseq.yml
 
 # Yeni Conda ortamı etkinleştirilir ve dört aracın sürümleri
